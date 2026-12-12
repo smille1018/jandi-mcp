@@ -1,0 +1,48 @@
+{
+  "name": "jandi-mcp",
+  "version": "0.2.0",
+  "description": "Unofficial MCP server that lets Claude read, search and summarize your JANDI (잔디) messenger topics and files.",
+  "scripts": {
+    "gen:cmaps": "node scripts/gen-cmaps.mjs",
+    "build": "npm run gen:cmaps && node scripts/build.mjs",
+    "typecheck": "npm run gen:cmaps && tsc -p .",
+    "setup": "node dist/jandi-mcp.mjs setup"
+  },
+  "keywords": [
+    "jandi",
+    "잔디",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "tosslab"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "jszip": "^3.10.2",
+    "mammoth": "^1.13.1",
+    "pdfjs-dist": "^4.10.38",
+    "read-excel-file": "^9.3.26",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "bin": {
+    "jandi-mcp": "dist/jandi-mcp.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "private": false
+}

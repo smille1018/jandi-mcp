@@ -1,0 +1,6 @@
+node_modules/
+dist/
+src/cmaps.ts
+*.log
+.DS_Store
+.env
